@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larga Vida a Scratch</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            background-color: darkorange;
+        }
+
+        nav li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+       
+        nav li a:hover {
+            background-color: orange;
+        }
+
+        .contenedor {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #ffffff;
+            border-bottom: 2px solid orange;
+        }
+    
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .btn-pildora {
+            display: inline-block;
+            text-decoration: none;
+            background-color: orange;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: bold;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .btn-pildora:hover {
+            background-color: white;
+            color: orange;
+            border: 2px solid orange;
+        }
+
+        .seccion-tarjetas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 40px 0;
+        }
+
+        .tarjeta {
+            background-color: skyblue;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 20px;
+            max-width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            color: white;
+        }
+
+        .tarjeta h3 {
+            margin-top: 0;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta p {
+            color: #e0e0e0;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="pago.html">Inicio</a></li>
+            <li><a href="https://scratch.mit.edu/starter-projects">Proyectos</a></li>
+            <li><a href="https://www.youtube.com/watch?v=a5DOIvjxiQ0">Tutoriales</a></li>
+            <li><a href="https://discord.com/invite/scratch-community-1140996822131802192">Comunidad</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+    <h1>Revivir Scratch</h1>
+    <p>No esta muerto pero hay que usarlo mas</p>
+    
+    <a href="pago.html" class="btn-pildora">Dame dinero!</a>
+    
+    <div style="margin-top: 30px;"> 
+        <img src="img/trucat.png" alt="Trucat" style="max-width: 250px; height: auto; display: block; margin: 0 auto;">
+
+        <main class="seccion-tarjetas">
+            <article class="tarjeta" style="background-color: darkorange;">
+                <h3>ES FACILISIMO</h3>
+                <p>Se programa con bloques de colores mas pancita imposible.</p>
+                <a href="pago.html" class="btn-pildora" style="padding: 10px 20px;">Ver más</a>
+            </article>
+
+            <article class="tarjeta" style="background-color: darkorange;">
+                <h3>NO ESTAS SOLO</h3>
+                <p>Comparte tus juegos y creaciones con gente cool (Que usa scratch obviamente)</p>
+                <a href="pago.html" class="btn-pildora" style="padding: 10px 20px;">Explorar</a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>SE EXITOSO</h3>
+                <p>La gente mas exitosa empeso usando scratch como Bill gates, Elon musk y muchos mas</p>
+                <a href="pago.html" class="btn-pildora" style="padding: 10px 20px;">Aprender</a>
+            </article>
+        </main>
+
+    </div>
+
+</body>
+</html>
